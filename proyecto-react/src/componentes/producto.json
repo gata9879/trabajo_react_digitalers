@@ -1,0 +1,55 @@
+{
+  "titulo": "Productos de Belleza",
+  "descripcion": "Descubre nuestra gama de productos de belleza diseñados para resaltar tu belleza natural.",
+  "productos": [
+    {
+      "id": 1,
+      "nombre": "Labiales",
+      "imagen": "imagenes/labiales.avif",
+      "precio": 1500,
+      "descripcion": "Colección de labiales de larga duración en varios tonos."
+    },
+    {
+      "id": 2,
+      "nombre": "Sombras",
+      "imagen": "imagenes/sombras.jpg",
+      "precio": 2000,
+      "descripcion": "Paleta de sombras de ojos con colores vibrantes."
+    },
+    {
+      "id": 3,
+      "nombre": "Peines",
+      "imagen": "imagenes/peines.jpg",
+      "precio": 800,
+      "descripcion": "Set de peines para todo tipo de cabello."
+    },
+    {
+      "id": 4,
+      "nombre": "Mascarillas",
+      "imagen": "imagenes/mascarilla facial.jpg",
+      "precio": 1200,
+      "descripcion": "Mascarillas faciales hidratantes y nutritivas."
+    },
+    {
+      "id": 5,
+      "nombre": "Mascarilla Nutritiva",
+      "imagen": "imagenes/mascarilla.jpg",
+      "precio": 1800,
+      "descripcion": "Mascarilla nutritiva para el cuidado profundo del cabello."
+    },
+    {
+      "id": 6,
+      "nombre": "Shampoo",
+      "imagen": "imagenes/shampoo.png",
+      "precio": 1000,
+      "descripcion": "Shampoo revitalizante para todo tipo de cabello."
+    },
+    {
+      "id": 7,
+      "nombre": "Tintura",
+      "imagen": "imagenes/tintura.webp",
+      "precio": 2200,
+      "descripcion": "Tintura de cabello de alta cobertura y brillo."
+    }
+  ]
+}
